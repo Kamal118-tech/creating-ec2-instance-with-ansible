@@ -1,0 +1,7 @@
+---
+- name: create a ec2 instance
+  hosts: localhost
+  connection: local
+
+  roles:
+    - kamalrole 
